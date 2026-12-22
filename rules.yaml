@@ -1,6 +1,8 @@
 # Derived from Aethersailor/Custom_OpenClash_Rules (CC BY-SA 4.0), commit 5d928870703a61e0d90ba035b3a3606fba653530.
 # Eight providers expanded in place. Targets retain upstream business names and icons, with the Pokemon folder prefix.
 rules:
+- 'DOMAIN-SUFFIX,airav.io,📂 🚀 手动选择'
+- 'DOMAIN-SUFFIX,freejavbt.com,📂 🚀 手动选择'
 - GEOSITE,private,📂 🎯 全球直连
 - GEOIP,private,📂 🎯 全球直连,no-resolve
 - DOMAIN-SUFFIX,00333118.com,📂 🎯 全球直连
