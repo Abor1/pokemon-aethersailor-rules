@@ -1,6 +1,7 @@
 # Derived from Aethersailor/Custom_OpenClash_Rules (CC BY-SA 4.0), commit 5d928870703a61e0d90ba035b3a3606fba653530.
 # Eight providers expanded in place. Targets retain upstream business names and icons, with the Pokemon folder prefix.
 rules:
+- 'DOMAIN-SUFFIX,1password.com,📂 🚀 手动选择'
 - 'DOMAIN-SUFFIX,ikuncode.ai,📂 🚀 手动选择'
 - 'DOMAIN-SUFFIX,ikuncode.cc,📂 🚀 手动选择'
 - 'DOMAIN-SUFFIX,airav.io,📂 🚀 手动选择'
